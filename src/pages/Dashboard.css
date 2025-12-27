@@ -1,0 +1,119 @@
+/* ===== Dashboard Base ===== */
+.dashboard-layout {
+    background: #F2F0EF;
+    min-height: 100vh;
+}
+
+.dashboard-content {
+    padding: 24px;
+}
+
+/* ===== Home Section ===== */
+.dashboard-home h1 {
+    color: #00965F;
+    font-size: 45px;
+    margin-bottom: 6px;
+    font-family: monospace;
+}
+
+.dashboard-home p {
+    color: #555;
+    margin-bottom: 24px;
+}
+
+/* ===== Stats Grid ===== */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-top: 35px;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-bottom: 75px;
+}
+
+.stat-card {
+    background: #fff;
+    /* border: 1px solid green; */
+    border-radius: 14px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    /* transition: transform 0.25s ease, box-shadow 0.25s ease; */
+    transition: background 0.2s ease, transform 0.2s ease;
+    /* border-top: 5px solid #0BDA51; */
+}
+
+.stat-card:hover {
+    /* transform: translateY(-4px); */
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08);
+    /* transform: translateX(-4px); */
+    transform: scale3d(1.10 1.10 1.10) ;
+    transform: translateX(-4px);
+}
+
+.stat-card h3 {
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.stat-card span {
+    font-size: 34px;
+    font-weight: bold;
+    color: #0BDA51;
+}
+
+/* ===== Quick Actions ===== */
+.quick-actions {
+    margin-bottom: 40px;
+}
+
+.quick-actions h2 {
+    margin-bottom: 16px;
+}
+
+.quick-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 16px;
+}
+
+.quick-btn {
+    border: 1px solid #00BB77;
+    color: #00965F;
+    padding: 16px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+    height: 105px;
+}
+
+.quick-btn:hover {
+    /* background: #b7d2b7; */
+    transform: translateY(-4px);
+    /* transform: translateX(-3px); */
+}
+
+/* ===== Recent Activity ===== */
+.recent-section {
+    margin-bottom: 55px;
+}
+
+.recent-card {
+    background: white;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 768px) {
+    .dashboard-content {
+        padding: 16px;
+    }
+}

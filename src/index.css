@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* LOGIN PAGE BACKGROUND */
+/* .login-page {
+  min-height: 100vh;
+  background-image: url("/login-bg.jpeg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.login-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+} */
+
+
+/* LOGIN BOX */
+/* .login-container {
+  position: relative;
+  z-index: 2;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  width: 350px;
+  text-align: center;
+} */
+
+/* BRANDING */
+/* .brand-header {
+  margin-bottom: 15px;
+} */
+
+/* .brand-logo {
+  width: 70px;
+  height: 70px;
+}
+
+.brand-name {
+  font-size: 26px;
+  font-weight: bold;
+  margin-top: 6px;
+} */
+
+/* FORM */
+/* .login-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+} */
+
+/* .login-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  background: #007bff;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+} */
+
+/* .signup-text {
+  margin-top: 15px;
+} */

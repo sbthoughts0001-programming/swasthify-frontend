@@ -1,0 +1,1435 @@
+/* Universal reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    /* background-color: #eaffe0; */
+}
+
+/* Make body responsive */
+body {
+    background-color: #F2F0EF;
+    padding: 0;
+    margin: 0;
+}
+
+/* Responsive container */
+.responsive-container {
+    width: 95%;
+    max-width: 480px;
+    margin: auto;
+    padding: 15px;
+}
+
+/* Buttons for mobile */
+button {
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 50px;
+    font-size: 16px;
+
+}
+
+/* Inputs for mobile */
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 10px;
+    margin: 1px 0px 7px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+/* Card styling for lists */
+.card {
+    padding: 12px;
+    background: white;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+
+}
+
+/* Mobile-friendly text */
+h2,
+h3 {
+    margin-bottom: 10px;
+    font-size: 27px;
+    /* color: #00BB77; */
+}
+
+.uploadedheading {
+    background-color: #00BB77;
+    text-align: center;
+    padding: 7px;
+    margin-bottom: 18px;
+}
+
+/* Breakpoint for small screens */
+@media (max-width: 600px) {
+
+    h2,
+    h3 {
+        font-size: 20px;
+    }
+
+    button {
+        font-size: 15px;
+    }
+
+    input,
+    textarea {
+        font-size: 14px;
+    }
+}
+
+/* Background image for auth pages */
+.auth-background {
+    min-height: 100vh;
+    background-image: url("/public/login-side1.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Low-opacity overlay */
+.auth-background::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    /* Adjust opacity here */
+    z-index: 1;
+}
+
+/* Make form appear above overlay */
+.auth-content {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    max-width: 400px;
+}
+
+/* Dashboard Layout */
+.dashboard-layout {
+    /* display: flex; */
+    min-height: 100vh;
+}
+
+
+
+/* Content area */
+.dashboard-content {
+    flex: 1;
+    padding: 20px;
+}
+
+/* Hide menu button on large screens */
+.menu-btn {
+    display: none;
+}
+
+/* MOBILE VIEW */
+@media (max-width: 768px) {
+
+    .dashboard-layout {
+        flex-direction: column;
+    }
+
+
+    .menu-btn {
+        display: block;
+        padding: 10px;
+        background: #007bff;
+        color: white;
+        border: none;
+        font-size: 18px;
+        width: 100%;
+        text-align: left;
+    }
+}
+
+/* Card container for profile page */
+.profile-card {
+    /* background: white; */
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    margin: 20px auto;
+    background-image: linear-gradient(135deg, #92FFC0 10%, #002661 100%);
+}
+
+.profile-title {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.profile-label {
+    font-weight: 600;
+    margin-top: 10px;
+    margin-bottom: 4px;
+    display: block;
+}
+
+.profile-save-btn {
+    width: 75%;
+    margin-top: 10px;
+    margin-bottom: 12px;
+    margin-left: 49px;
+    padding: 10px;
+    background: #00c07f;
+    color: white;
+    font-size: 16px;
+    border-radius: 50px;
+    border: none;
+
+}
+
+/* ===== */
+
+.profile-save-btn {
+    background-image: linear-gradient(to right, #348F50 0%, #56B4D3 51%, #348F50 100%)
+}
+
+.profile-save-btn {
+    margin: 10px auto;
+    padding: 15px 45px;
+    text-align: center;
+    text-transform: uppercase;
+    transition: 0.5s;
+    background-size: 200% auto;
+    color: white;
+    box-shadow: 0 0 -10px #eee;
+    border-radius: 40px;
+    display: block;
+}
+
+.profile-save-btn:hover {
+    background-position: right center;
+    /* change the direction of the change here */
+    color: #fff;
+    text-decoration: none;
+}
+
+/* ===== */
+
+
+/* Vitals Page Cards */
+.vitals-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    margin-bottom: 20px;
+}
+
+.vitals-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.vitals-label {
+    font-weight: 600;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.vitals-save-btn {
+    width: 75%;
+    padding: 10px;
+    background: #00c07f;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    margin-top: 15px;
+    /* margin: auto; */
+    margin-left: 49px;
+}
+
+/* Vitals history cards */
+.vitals-history-card {
+    background: #fafafa;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #e1e1e1;
+    margin-bottom: 12px;
+}
+
+.vitals-history-title {
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+/* Medication Page Styles */
+.med-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    margin-bottom: 20px;
+}
+
+.med-title {
+    text-align: center;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.med-label {
+    font-weight: 600;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.med-btn {
+    width: 75%;
+    padding: 10px;
+    background: #00c07f;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    margin-left: 49px;
+}
+
+.med-history-card {
+    background: #50c87896;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #cbcbcb;
+    margin-bottom: 15px;
+}
+
+.med-history-title {
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+/* MAIN PAGE */
+.login-page {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 100vh;
+}
+
+/* LEFT IMAGE */
+.login-left {
+    background-image: url("/public/login-side1.jpeg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* RIGHT SIDE */
+.login-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f4f6f8;
+}
+
+/* LOGIN BOX */
+.login-container {
+    background: white;
+    padding: 35px;
+    border-radius: 14px;
+    width: 360px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+/* BRAND */
+.brand-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.brand-logo {
+    height: 200px;
+    width: auto;
+}
+
+.brand-name {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* FORM */
+.login-container input {
+    width: 100%;
+    padding: 11px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 11px;
+    margin-top: 10px;
+    background: #00c07f;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    background: #0056b3;
+}
+
+.signup-text {
+    margin-top: 15px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+    .login-page {
+        grid-template-columns: 1fr;
+    }
+
+    .login-left {
+        display: none;
+    }
+}
+
+
+/* SOFT FADE + SLIDE */
+@keyframes fadeSlideIn {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.login-container {
+    animation: fadeSlideIn 0.6s ease-out;
+}
+
+.login-left {
+    animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+/* ===== CONTENT ===== */
+.dashboard-content {
+    padding: 20px;
+    margin-top: 25px
+}
+
+
+/* Hamburger */
+.menu-btn {
+    display: none;
+    font-size: 22px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #01140b;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .brand-text {
+        display: none;
+    }
+}
+
+/* Dashboard cards css recent */
+
+
+.dashboard-home h1 {
+    margin-bottom: 6px;
+}
+
+.dashboard-home p {
+    color: #555;
+    margin-bottom: 10px;
+}
+
+/* Cards grid */
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* Card style */
+.card {
+    background: #ffffff;
+    border: 1px solid #d1e7dd;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card h3 {
+    color: #0f5132;
+    margin-bottom: 8px;
+}
+
+.card span {
+    font-size: 32px;
+    font-weight: bold;
+    color: #198754;
+}
+
+.card p {
+    margin-top: 6px;
+    font-size: 14px;
+    color: #555;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+
+/* for sidebar */
+.sidebar-links a.active-link {
+    /* font-weight: bold; */
+    color: white;
+    /* display: none; */
+    text-decoration: none;
+    align-items: center;
+}
+
+
+/* navbar animations */
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-10px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+
+/* homepage cards recent */
+
+@media (max-width: 768px) {
+    .card {
+        padding: 24px;
+    }
+
+    .card h3 {
+        font-size: 18px;
+    }
+
+    .card span {
+        font-size: 36px;
+    }
+
+    .nav-links a {
+        font-size: 16px;
+    }
+}
+
+
+/* Family members css recent */
+.page-container {
+    padding: 20px;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-bottom: 15px;
+    text-decoration: none;
+    color: green;
+    font-weight: bold;
+}
+
+.family-form {
+    /* max-width: 400px; */
+    background: #f6fff6;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.family-form input,
+.family-form select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+.family-form button {
+    padding: 10px;
+    /* background: green; */
+    color: white;
+    border: none;
+    border-radius: 20px;
+    width: 140px;
+}
+
+.family-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.family-card {
+    border: 1px solid #ddd;
+    padding: 12px;
+    border-radius: 6px;
+    background: white;
+}
+
+
+/* recent */
+/* ===============================
+   DASHBOARD HOME — DESKTOP ONLY
+================================ */
+@media (min-width: 1024px) {
+
+    .dashboard-home {
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    .dashboard-home-header {
+        margin-bottom: 30px;
+    }
+
+    .dashboard-home-header h1 {
+        font-size: 28px;
+        margin-bottom: 6px;
+    }
+
+    .dashboard-home-cards {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+
+    .dashboard-card {
+        background: #ffffff;
+        padding: 24px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+        cursor: pointer;
+        transition: transform 0.2s ease;
+    }
+
+    .dashboard-card:hover {
+        transform: translateY(-4px);
+    }
+
+    .dashboard-card h3 {
+        margin-bottom: 8px;
+        color: #1f7a4d;
+        /* green theme */
+    }
+}
+
+/* Recent Navbar css */
+/* VISIBILITY HELPERS */
+.desktop-only {
+    display: none;
+}
+
+.mobile-only {
+    display: inline-block;
+}
+
+@media (min-width: 1024px) {
+    .desktop-only {
+        display: flex;
+    }
+
+    .mobile-only {
+        display: none;
+    }
+}
+
+/* ACTIVE LINK */
+.active-link {
+    background: #198754;
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+
+/* Hide desktop links on mobile */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    .brand-text {
+        display: none;
+        /* only logo on phone */
+    }
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .dashboard-cards {
+        grid-template-columns: 1fr;
+        border: 1px solid green;
+        border-radius: 10;
+    }
+}
+
+.stat-card {
+    /* background: #ffffff; */
+    /* border-radius: 12px; */
+    /* padding: 20px; */
+    /* text-align: center; */
+    /* border-left: 5px solid #2e7d32; */
+    /* transition: transform 0.2s ease; */
+    /* background-image: linear-gradient(135deg, #92FFC0 10%, #002661 100%); */
+}
+
+/* .stat-card: :hover {
+    transform: scale(1.05);
+} */
+
+.stat-card h3 {
+    margin-bottom: 8px;
+    font-size: 19px;
+}
+
+.stat-card span {
+    font-size: 32px;
+    font-weight: bold;
+    color: #166c1b;
+}
+
+@media (max-width: 768px) {
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+
+/* Documents preview */
+.doc-thumbnail {
+    width: 150px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: transform 0.2s ease;
+}
+
+.doc-thumbnail:hover {
+    transform: scale(1.05);
+}
+
+/* Fullscreen preview */
+.image-preview-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.image-preview {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 5px;
+    background: white;
+}
+
+/* save & delete buttons */
+.doc-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.doc-actions button {
+    padding: 4px 10px;
+    font-size: 14px;
+    cursor: pointer;
+    background-color: white;
+}
+
+.doc-actions .first {
+    border: 1px solid #00BB77;
+    color: #00BB77;
+}
+
+.doc-actions .second {
+    border: 1px solid red;
+    color: red;
+}
+
+
+/* GRID + RESPONSIVE CSS */
+.documents-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.document-card {
+    border: 1px solid #ddd;
+    padding: 12px;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.doc-name {
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.doc-time {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .documents-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Document.js css */
+.upload-card {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0px 60px;
+}
+
+.upload-inner {
+    /* background-color: #b1efbf; */
+    border: 1px solid #00BB77;
+    border-radius: 12px;
+    padding: 18px;
+    text-align: center;
+    width: 100%;
+    max-width: 420px;
+}
+
+.choose-btn {
+    padding: 5px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: inline-block;
+    margin-top: 15px;
+    border: 1px solid #00BB77;
+}
+
+.upload-btn {
+    margin-top: 20px;
+    padding: 8px 22px;
+    background-color: #00BB77;
+    color: white;
+}
+
+.documents-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(222px, 1fr));
+    gap: 16px;
+}
+
+.document-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.doc-thumbnail {
+    width: 100%;
+    max-height: 140px;
+    object-fit: cover;
+    cursor: zoom-in;
+}
+
+.doc-actions {
+    display: flex;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.image-preview-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-preview-overlay img {
+    max-width: 90%;
+    max-height: 90%;
+}
+
+/* New family css */
+.family-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+}
+
+.family-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    position: relative;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.card-actions {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    display: flex;
+    gap: 8px;
+}
+
+.card-actions button {
+    border: none;
+    background: #eee;
+    padding: 6px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.family-form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #55e455;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+@media (max-width: 768px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.icon-btn {
+    border: none;
+    background: #f3f4f6;
+    padding: 6px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.icon-btn.danger {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+
+.primary-btn {
+    background-color: #00c07f;
+}
+
+.secondary-btn {
+    background-color: #d33131;
+}
+
+
+.family-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+/* Keep button compact */
+.add-member-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 17px;
+    padding: 8px 14px;
+    width: 150px;
+    background-color: #00c07f
+}
+
+/* Mobile: stack naturally */
+@media (max-width: 768px) {
+    .family-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
+
+
+@keyframes slideFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-form {
+    animation: slideFadeIn 0.35s ease-out;
+}
+
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-card {
+    animation: fadeUp 0.3s ease-out;
+}
+
+
+/* css for vitals */
+.page-container {
+    padding: 20px;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.primary-btn {
+    background: #00BB77;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    width: 145px;
+}
+
+.secondary-btn {
+    background: #d33131;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    color: white;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.data-card {
+    background: #fff;
+    padding: 16px;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.card-actions svg {
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.form-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 16px;
+    margin-top: 20px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 14px;
+}
+
+.form-grid label {
+    font-weight: 600;
+    margin-bottom: 4px;
+    display: block;
+}
+
+.form-actions {
+    margin-top: 16px;
+    display: flex;
+    gap: 10px;
+    width: fit-content;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
+
+
+
+
+
+
+/* ===== */
+.page-container {
+    padding: 20px;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    /* align-items: center; */
+}
+
+.add-btn {
+    background: #00BB77;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 20px;
+    display: flex;
+    gap: 6px;
+    cursor: pointer;
+    width: 140px;
+}
+
+.form-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+.form-card label {
+    font-weight: 600;
+    margin-top: 10px;
+    display: block;
+}
+
+.form-card input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.form-actions {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.sav-btn {
+    width: 100px;
+    border-radius: 30px;
+    color: white;
+    background-color: #00BB77;
+}
+
+.cancel-btn {
+    background: #d33131;
+    color: white;
+    width: 100px;
+    border-radius: 30px;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.data-card {
+    background: #fff;
+    padding: 16px;
+    border-radius: 12px;
+    position: relative;
+}
+
+.card-actions {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    gap: 10px;
+    cursor: pointer;
+}
+
+
+/* == Animations == */
+/* ---------- BASIC ANIMATIONS ---------- */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-15px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* ---------- UTILITY CLASSES ---------- */
+.fade-in {
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+.slide-up {
+    animation: slideUp 0.4s ease-out;
+}
+
+.slide-down {
+    animation: slideDown 0.35s ease-out;
+}
+
+/* ---------- HOVER FEEDBACK ---------- */
+.data-card:hover,
+.dashboard-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    transition: all 0.25s ease;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+.stat-card:hover {
+    transform: scale3d(1.10, 1.10, 1.10);
+    transition: all 0.5 ease-out;
+}
+
+/* stat cards animation */
+/* ===== Dashboard Stat Card Animations ===== */
+
+@keyframes statFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.stat-card {
+    animation: statFadeUp 0.5s ease-out both;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+
+/* ===== */
+
+
+/* .stat-card {
+    background-image: linear-gradient(to right, #DCE35B 0%, #45B649 51%, #DCE35B 100%)
+}
+
+.stat-card {
+    margin: 10px;
+    padding: 15px 45px;
+    text-align: center;
+    text-transform: uppercase;
+    transition: 0.5s;
+    background-size: 200% auto;
+    color: white;
+    box-shadow: 0 0 20px #eee;
+    border-radius: 10px;
+    display: block;
+} */
+
+.stat-card:hover {
+    transform: scale3d(1.10 1.10 1.10);
+}
+
+
+/* ===== */
+
+
+/* Hover effect (desktop only) */
+/* @media (hover: hover) {
+    .stat-card:hover {
+        transform: translateY(-6px);
+        transform: scale3d(1.10 1.10 1.10);
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+    }
+} */
+
+
+/* ==== */
+/* ===== Toast Notification ===== */
+.toast {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    min-width: 260px;
+    padding: 14px 18px;
+    border-radius: 10px;
+    color: #fff;
+    font-weight: 500;
+    z-index: 9999;
+    animation: toastSlide 0.35s ease, toastFade 0.35s ease 2.8s forwards;
+}
+
+.toast.success {
+    background: #00b894;
+}
+
+.toast.error {
+    background: #d63031;
+}
+
+@keyframes toastSlide {
+    from {
+        transform: translateX(120%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes toastFade {
+    to {
+        opacity: 0;
+        transform: translateX(120%);
+    }
+}
+
+/* Mobile adjustment */
+@media (max-width: 768px) {
+    .toast {
+        right: 10px;
+        left: 10px;
+        width: auto;
+    }
+}
+
+/* ==== */

@@ -1,0 +1,121 @@
+.navicons {
+    vertical-align: text-top;
+}
+
+.navbar {
+    position: sticky;
+    top: 16px;
+    z-index: 999;
+    border: 1px solid #00BB77;
+    width: 94vw;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 20px;
+    height: 60px;
+    border-radius: 200px;
+}
+
+/* Left section */
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 0px;
+}
+
+/* Brand */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0px;
+    text-decoration: none;
+}
+
+.brand-logo1 {
+    height: 60px;
+    width: auto;
+}
+
+/* Links */
+.nav-links {
+    display: flex;
+    gap: 0px;
+    align-items: center;
+}
+
+.nav-links a {
+    color: rgb(0, 0, 0);
+    margin: 0px 10px;
+    text-decoration: none;
+    font-weight: 500;
+    /* border: 1px solid #00BB77; */
+    /* border-radius: 200px; */
+    padding: 8px 10px;
+
+    text-decoration: none;
+    font-weight: 500;
+    color: #00965F;
+}
+
+.nav-links a:hover {
+    text-decoration: none;
+    color: #5cb091;
+}
+
+/* Active page css */
+.nav-links a.active-link {
+    background: #00BB77;
+    color: white;
+    padding: 8px 10px;
+    border-radius: 200px;
+}
+
+.brand {
+    margin-left: 0px;
+}
+
+.logout-btn {
+    /* background: #198754; */
+    color: #00BB77;
+    border: 1px solid #00BB77;
+    padding: 8px 10px 8px 5px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.logout-btn {
+    width: 100%;
+    height: 35px;
+    margin: auto;
+    /* margin-top: 10px; */
+    padding: 12px;
+    background: transparent;
+    border: 1px solid #00BB77;
+    border-radius: 35px;
+    color: #00BB77;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    justify-content: center;
+    font-weight: 600;
+}
+
+.logout-btn:hover {
+    background: #00BB77;
+    color: white;
+}
+
+.brand-text {
+    font-size: 25px;
+    font-weight: 700;
+    color: #00965F;
+    font-family: monospace;
+}
+
+@media (max-width: 768px) {
+    .brand {
+        margin-left: 275px;
+    }
+}
